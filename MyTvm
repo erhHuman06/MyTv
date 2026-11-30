@@ -410,7 +410,9 @@ http://izlego.minikirppis-com.workers.dev/ID=2919229346c4e9a95ddb3f
 http://izlego.minikirppis-com.workers.dev/ID=38404756531618c87fcc66
 
 
-
+#EXTINF:-1 group-title="SPOR" , SporTV 1 (9)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:clock-jitter=0   // 
 
 
 
@@ -423,6 +425,11 @@ http://izlego.minikirppis-com.workers.dev/ID=38404756531618c87fcc66
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:live-caching=4000
 https://cdn.codenet.work/streamgo/stremgo123/4865.m3u8
+
+#EXTINF:-1 group-title="SPOR" ,SporTV 2 (a)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:live-caching=4000
+http://izlego.minikirppis-com.workers.dev/ID=1447241506bdccfad8b85c
 
 #EXTINF:-1 group-title="SPOR" ,SporTV 3
 #EXTVLCOPT:http-reconnect=true
@@ -447,7 +454,7 @@ https://cdn.codenet.work/streamgo/stremgo123/4868.m3u8
 
 
 #EXTINF:-1 group-title="SPOR" ,TRT SPOR
-https://ladyboy.yedektv.cfd//trt-spor/tracks-v1a1/mono.m3u8
+http://izlego.minikirppis-com.workers.dev/ID=601788690f9e0a5148c48
 
 #EXTINF:-1 group-title="SPOR" ,TRT SPOR YILDIZ
 https://cdn.codenet.best/streamgo/stremgo123/4875.m3u8
