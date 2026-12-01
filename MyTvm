@@ -426,11 +426,6 @@ http://izlego.minikirppis-com.workers.dev/ID=38404756531618c87fcc66
 #EXTVLCOPT:live-caching=4000
 https://cdn.codenet.work/streamgo/stremgo123/4865.m3u8
 
-#EXTINF:-1 group-title="SPOR" ,SporTV 2 (a)
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:live-caching=4000
-http://izlego.minikirppis-com.workers.dev/ID=1447241506bdccfad8b85c
-
 #EXTINF:-1 group-title="SPOR" ,SporTV 3
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:live-caching=4000
